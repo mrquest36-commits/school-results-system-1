@@ -1,0 +1,40 @@
+import type { Student } from "@/types/student";
+
+export const students: Student[] = [
+  {
+    id: 1,
+    studentId: "SCH-2026-001",
+    firstName: "Kwame",
+    lastName: "Mensah",
+    gender: "Male",
+    className: "JHS 1",
+    guardianName: "Kofi Mensah",
+    guardianPhone: "0241234567",
+    admissionYear: 2026,
+    status: "Active",
+  },
+  {
+    id: 2,
+    studentId: "SCH-2026-002",
+    firstName: "Ama",
+    lastName: "Boateng",
+    gender: "Female",
+    className: "JHS 1",
+    guardianName: "Akosua Boateng",
+    guardianPhone: "0207654321",
+    admissionYear: 2026,
+    status: "Active",
+  },
+  {
+    id: 3,
+    studentId: "SCH-2026-003",
+    firstName: "Yaw",
+    lastName: "Owusu",
+    gender: "Male",
+    className: "JHS 2",
+    guardianName: "Kwesi Owusu",
+    guardianPhone: "0551122334",
+    admissionYear: 2026,
+    status: "Inactive",
+  },
+];
