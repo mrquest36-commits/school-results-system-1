@@ -1,5 +1,6 @@
 import Sidebar from "./Sidebar";
 import TopNavbar from "./TopNavbar";
+import { Toaster } from "sonner";
 
 type AppLayoutProps = {
   children: React.ReactNode;
@@ -14,7 +15,13 @@ export default function AppLayout({ children }: AppLayoutProps) {
         <TopNavbar />
 
         <main className="flex-1 p-6">
-          {children}
+           {children}
+
+  <Toaster
+    richColors
+    position="top-right"
+    closeButton
+  />
         </main>
       </div>
     </div>
